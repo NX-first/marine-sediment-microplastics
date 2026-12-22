@@ -1,0 +1,177 @@
+﻿field,value,training_groups
+method,μ-FTIR,254
+method,FTIR,71
+method,ATR-FTIR,60
+method,"Day grab, Nile Red and FTIR on a subset",52
+method,micro-FTIR,52
+method,ROV (Hailong),37
+method,"Van Veen grab, visual sorting with FTIR subsampling",34
+method,Remotely operated vehicle,34
+method,Raman Spectrometer,30
+method,GC (Gravity piston corer),25
+method,Van Veen grab,25
+method,"μ-FTIR, SEM-EDS",21
+method,Visual sorting with FTIR subsampling,20
+method,Van Veen grab and micro-FTIR,20
+method,"ATR-FTIR, FPA-FTIR",19
+method,Density separation and Raman spectroscopy,18
+method,"Ocean-50 Grab, stereomicroscopy and Raman subsampling",18
+method,"Box corer, Nile Red screening and subset micro-ATR-FTIR",16
+method,"Van Veen Grab, stereomicroscopy and Raman subsampling",15
+method,"μ-FTIR, Raman Spectrometer",14
+method,Microscopy,14
+method,"Van Veen grab, pooled top 5 cm from three grabs",13
+method,"Van Veen grab, fluorescence screening",13
+method,"μ-FTIR, FTIR",12
+method,Multicorer and micro-FTIR imaging,11
+method,ROV (Chuangxin),10
+method,ROV (Faxian),10
+method,Day grab,10
+method,Raman Spectroscopy,9
+method,micro-Raman,9
+method,Micro-FTIR,8
+method,ATR-μ-FTIR,8
+method,Density separation,8
+method,HOV (Fendouzhe),7
+method,ATR-FTIR and micro-FTIR,7
+method,Van Veen grab and Nile Red screening,5
+method,Box corer,5
+method,"FTIR, LDIR",5
+method,Van Veen grab and optical microscopy,5
+method,"hand-operated drag, stereomicroscopy and Raman subsampling",4
+method,ROV (Haima),3
+method,ROV (Hailong IV),3
+method,HOV (Jiaolong),3
+method,Megacorer,3
+method,Metal spoon,3
+method,"μ-FTIR, Raman",3
+method,Ekman grab,2
+method,"μ-FTIR, LC-MS/MS",2
+method,"LDIR, FTIR",2
+method,"Rumohr corer, micro-FTIR imaging",1
+method,LDIR,1
+method,μ-ATR-FTIR,1
+method,FPA-μ-FTIR,1
+method,"K/C Denmark multi-corer, 1 cm sections",1
+sea,Colombian Caribbean,47
+sea,Beibu Gulf,40
+sea,Baltic Sea,38
+sea,Bohai and Yellow seas,37
+sea,Chukchi Sea,35
+sea,Southern North Sea,35
+sea,Northeast Atlantic margin,34
+sea,Bohai Sea,33
+sea,South China Sea,25
+sea,South Atlantic,24
+sea,Mariana Trench,22
+sea,Southwestern Black Sea,22
+sea,Tyrrhenian Sea,21
+sea,East China Sea,21
+sea,Eastern Indian Ocean,21
+sea,Southern Ocean,21
+sea,Coastal Japan,20
+sea,Yellow and East China seas,20
+sea,Shandong coast,20
+sea,Northern North Sea,19
+sea,North Sea,19
+sea,East Siberian Sea,18
+sea,Northeast Mediterranean,18
+sea,Taiwan Strait and adjacent waters,17
+sea,Bay of Bengal,17
+sea,Banten Bay,16
+sea,Haizhou Bay,16
+sea,Hainan coast,15
+sea,Western Pacific,14
+sea,"Western Black Sea, Romania",14
+sea,Gulf of Thailand,14
+sea,Taiwan coast,13
+sea,"Dogger Bank, North Sea",12
+sea,Atlantic coast of Portugal,12
+sea,Central Pacific,10
+sea,The Mariana Trench,10
+sea,South Yellow Sea,10
+sea,Celtic Sea,9
+sea,Arabian Sea and Andaman Sea,9
+sea,Australia,9
+sea,"Kuril-Kamchatka Trench, North Pacific",8
+sea,Clarion-Clipperton Zone,8
+sea,Bohai Strait,8
+sea,Black Sea,8
+sea,North Yellow Sea,8
+sea,Spanish Mediterranean shelf,8
+sea,Prydz Bay,7
+sea,"HAUSGARTEN, Arctic Ocean",7
+sea,Gemlik Bay,7
+sea,Inner Danish waters,7
+sea,"Norwegian Sea, Norway",7
+sea,Southeast Pacific,6
+sea,English Channel,6
+sea,Northern South China Sea,6
+sea,Tokyo Bay,6
+sea,"Galway Bay, Northeast Atlantic",5
+sea,Bering and Chukchi seas,5
+sea,San Pedro Bay,5
+sea,Korean waters,5
+sea,Laizhou Bay,5
+sea,"Eastern Black Sea, Georgia",4
+sea,Western English Channel,4
+sea,Irish Sea,4
+sea,"W (Mele Bay), Vanuatu",4
+sea,Atlantic Ocean,4
+sea,Adriatic Sea,4
+sea,Qingdao coast,4
+sea,Western Indian Ocean,3
+sea,"Rockall Trough, North Atlantic",3
+sea,"Tarragona, Mediterranean Sea, Spain",3
+sea,Banggai Sea,3
+sea,HAUSGARTEN,3
+sea,Central Indian Ocean Basin,3
+sea,Arctic Ocean,3
+sea,Mendeleev Ridge,2
+sea,"Canyons, Celtic Sea",2
+sea,"North West Jones Bank, Celtic Sea",2
+sea,"Tanzania, Indian Ocean",2
+sea,Flores Sea,2
+sea,Barcelona continental shelf,2
+sea,Inner Oslofjord,2
+sea,Kongsfjorden,2
+sea,"Fedje/Shetland, Norway",2
+sea,"Disko Bay, Greenland",1
+sea,"L (Offshore Transect Port Vila 2), Vanuatu",1
+sea,Irish Sea and St. George's Channel,1
+sea,Svalbard,1
+sea,Xiangshan Bay,1
+sea,Coral Sea,1
+sea,China coast,1
+sea,Xiamen Bay,1
+sea,"Balearic Sea, Ebro prodelta",1
+sea,"Bjornoya W, Norway",1
+sea,"Fugloya Bjornoya, Norway",1
+habitat,Submerged seabed,352
+habitat,Offshore bottom sediment,200
+habitat,Seabed sediment,114
+habitat,Coastal seabed,52
+habitat,Deep-sea sediment,49
+habitat,Coastal seafloor,44
+habitat,Bathyal ridge region,27
+habitat,Coastal plain area,23
+habitat,Deep-sea trench,22
+habitat,Seabed surface sediment,20
+habitat,Abyssal plain area,19
+habitat,Seafloor sediment core,16
+habitat,Offshore seafloor,13
+habitat,Sublittoral sediment,13
+habitat,Continental slope area,12
+habitat,Hadal trench area,10
+habitat,Marine bay,9
+habitat,Offshore seabed,9
+habitat,Continental shelf,8
+habitat,Continental shelf area,7
+habitat,Shelf sediment core,7
+habitat,Seabed sediment core,4
+habitat,Deep-sea sediment core,3
+habitat,Nearshore seabed,2
+habitat,Glacimarine sediment core,1
+habitat,Prodelta seabed,1
+environment,Seabed,1003
+environment,Seabed core,34

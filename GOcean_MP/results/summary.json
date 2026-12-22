@@ -1,0 +1,34 @@
+{
+  "method_training_events": 314,
+  "environment_q95": 0.3394642161274631,
+  "depth_min": 3.0,
+  "depth_max": 8255.2,
+  "standardized_sites": {
+    "n": 80,
+    "log_r2": 0.14621486292176678,
+    "mae": 196.52930367359653,
+    "median_ae": 106.53878357361091,
+    "spearman": 0.5644430640220226
+  },
+  "matched_events": 79,
+  "matched_grid": {
+    "n": 58,
+    "log_r2": 0.06816978140451169,
+    "mae": 185.310583462998,
+    "median_ae": 107.71985614791203,
+    "spearman": 0.41684482524886807
+  },
+  "replicates": 200,
+  "seed": 927,
+  "n_reference": 46077,
+  "n_ocean": 45949,
+  "n_valid": 44212,
+  "n_near": 6755,
+  "n_polar": 2806,
+  "n_method_near": 3007,
+  "n_env_match": 12593,
+  "total_ocean_km2": 361174409.2106879,
+  "covered_km2": 360161218.57219476,
+  "area_weighted_mean": 188.5341290461521,
+  "model_sha256": "eccf933618455398440e86fc67029f71546a50a453af2587ab291337bd8b090e"
+}

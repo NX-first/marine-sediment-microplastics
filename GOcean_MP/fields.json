@@ -1,0 +1,242 @@
+[
+ [
+  "grid_id",
+  "Reference cell identifier",
+  "Index",
+  "From GOcean_CH4_Flux.xlsx. Multiply (lat_s + 90) by 360 and add lon_w + 180. The 46,077 rows retain the original order."
+ ],
+ [
+  "lon_degE",
+  "Cell centre longitude",
+  "degrees east",
+  "Signed decimal degrees from −180 to 180. Use this column to map the regular grid."
+ ],
+ [
+  "lat_degN",
+  "Cell centre latitude",
+  "degrees north",
+  "Signed decimal degrees from −90 to 90. Use this column to map the regular grid."
+ ],
+ [
+  "lon_w",
+  "Western boundary",
+  "degrees east",
+  "Half a degree west of the centre."
+ ],
+ [
+  "lon_e",
+  "Eastern boundary",
+  "degrees east",
+  "Half a degree east of the centre."
+ ],
+ [
+  "lat_s",
+  "Southern boundary",
+  "degrees north",
+  "Half a degree south of the centre."
+ ],
+ [
+  "lat_n",
+  "Northern boundary",
+  "degrees north",
+  "Half a degree north of the centre."
+ ],
+ [
+  "region",
+  "Ocean sector",
+  "Category",
+  "Five coarse regions carried over from the reference. These labels have no role in the model’s sampling context."
+ ],
+ [
+  "ocean_area_m2",
+  "Wet area in the cell",
+  "m²",
+  "Reference GEBCO wet area. Use this for area weighting. Converting concentration to a particle inventory would also require dry sediment mass."
+ ],
+ [
+  "mean_depth_m",
+  "Mean water depth",
+  "m",
+  "Positive depth over the wet part of the cell. The model uses this value even if the extraction point has moved within the cell."
+ ],
+ [
+  "MP_status",
+  "Location or reason for a gap",
+  "Category",
+  "Outside R4, No wet pixel and Sparse grids explain missing estimates. Polar extension takes priority over Near site and Distant. The distance cutoff is 500 km."
+ ],
+ [
+  "MP_rep_items_kg",
+  "Main micro-FTIR estimate",
+  "items/kg dry",
+  "Use this field to map the standardized scenario. It back-transforms the fitted log prediction at a representative wet point. The first available value is in row 109."
+ ],
+ [
+  "MP_valid",
+  "Estimate available",
+  "0 or 1",
+  "1 requires an R4 cell, a wet sampling point and at least 12 of 18 grid variables. Check MP_polar and distance separately. Blank estimates indicate missing support."
+ ],
+ [
+  "MP_distance_km",
+  "Distance to training data",
+  "km",
+  "Great-circle distance from the cell centre to the nearest of 966 distinct training positions across all methods. The Earth radius is 6,371.0088 km."
+ ],
+ [
+  "MP_near_obs",
+  "Any training site within 500 km",
+  "0 or 1",
+  "1 includes 500 km, following the R4 sediment convention. Proximity alone cannot establish accuracy."
+ ],
+ [
+  "MP_p50_items_kg",
+  "Median of bootstrap estimates",
+  "items/kg dry",
+  "The 50th percentile of 200 site-block refits under the same micro-FTIR scenario. The original fitted model supplies the main estimate."
+ ],
+ [
+  "MP_p025_items_kg",
+  "Lower bootstrap percentile",
+  "items/kg dry",
+  "The 2.5th percentile of the 200 estimates in this cell. This describes variation under resampling of the training sites."
+ ],
+ [
+  "MP_p975_items_kg",
+  "Upper bootstrap percentile",
+  "items/kg dry",
+  "The 97.5th percentile. The interval omits measurement error, shifts in protocol, grid uncertainty and extrapolation bias."
+ ],
+ [
+  "MP_log1p",
+  "Predicted log abundance",
+  "Log scale",
+  "Natural logarithm of one plus the main estimate. Use exp(MP_log1p) − 1 to return to items per kg of dry sediment."
+ ],
+ [
+  "MP_high_1000",
+  "Main estimate ≥ 1,000",
+  "0 or 1",
+  "A descriptive cutoff in items/kg dry sediment. All available main estimates fall below it. This cannot rule out high values in field samples."
+ ],
+ [
+  "MP_method_km",
+  "Distance to micro-FTIR data",
+  "km",
+  "Great-circle distance from the cell centre to the nearest training event using the main analytical method."
+ ],
+ [
+  "MP_env_dist",
+  "Nearest environmental distance",
+  "Scaled distance",
+  "Minimum Euclidean distance to a micro-FTIR event using the model’s transformed grid fields and missingness indicators."
+ ],
+ [
+  "MP_env_match",
+  "Similar conditions and depth",
+  "0 or 1",
+  "1 requires MP_env_dist ≤ 0.3394642161 and depth from 3 to 8,255.2 m. The cutoff is the 95th percentile of nearest distances across distinct training blocks for micro-FTIR."
+ ],
+ [
+  "N_env",
+  "Available grid variables",
+  "Count",
+  "Number of the 18 environmental variables obtained before imputation. Zero denotes no wet pixel. The model uses training medians and missingness flags for partial inputs."
+ ],
+ [
+  "MP_polar",
+  "Beyond the station latitude limit",
+  "0 or 1",
+  "1 marks |latitude| ≥ 81°. A spherical search extends the environmental lookup at these latitudes. Filter to 0 for the original latitude range."
+ ],
+ [
+  "R4_ocean",
+  "Reference ocean mask",
+  "0 or 1",
+  "The R4 annual member archive retains 45,949 cells. The 128 excluded Caspian cells remain in the table to preserve the original grid."
+ ],
+ [
+  "MP_FTIR_items_kg",
+  "FTIR sensitivity scenario",
+  "items/kg dry",
+  "Same fitted model and inputs with the method set to FTIR. Differences may include study and sampling effects. Interpret as a sensitivity check."
+ ],
+ [
+  "MP_ATR_items_kg",
+  "ATR-FTIR sensitivity scenario",
+  "items/kg dry",
+  "Same model with the method set to ATR-FTIR. Each scenario represents a separate predicted concentration. Never sum method scenarios."
+ ],
+ [
+  "input_lon",
+  "Prediction point longitude",
+  "degrees east",
+  "The cell centre where wet, otherwise the longitude of the closest wet ETOPO 1 arc minute pixel centre within the same cell."
+ ],
+ [
+  "input_lat",
+  "Prediction point latitude",
+  "degrees north",
+  "Latitude paired with input_lon. Both coordinates are blank where the R4 mask excludes a cell or ETOPO has no wet pixel."
+ ],
+ [
+  "Interpretation",
+  "Conditional spatial scenario",
+  "Scope",
+  "Use the estimates to explore how the fitted model responds to standardized inputs. Accuracy at individual sites and detection of pollution hotspots remain uncertain."
+ ],
+ [
+  "Grid check",
+  "58 matched holdout cells",
+  "Log R² 0.0682",
+  "79 of 80 micro-FTIR holdout events matched available cells. Compare the map to the mean observed abundance per cell on the ln(1 + y) scale. Cell MAE was 185.31 items/kg dry."
+ ],
+ [
+  "Site check",
+  "80 micro-FTIR holdout events",
+  "Log R² 0.1462",
+  "With standardized context but original site covariates, performance fell sharply. The original 0.8626 log R² uses actual sampling information across methods and does not apply to the map."
+ ],
+ [
+  "Protocol",
+  "Shared analytical scenario",
+  "Fixed inputs",
+  "The most common method in training was micro-FTIR, with 314 of 1,037 events. Set habitat to Submerged seabed, environment to Seabed and sea to Unknown. Leave year and size limits blank."
+ ],
+ [
+  "Coverage",
+  "44,212 estimates",
+  "99.72% of area",
+  "Of 45,949 R4 cells, 390 have no matching wet ETOPO pixel and 1,347 have fewer than 12 grid values. Estimates include 2,806 polar cells."
+ ],
+ [
+  "Support",
+  "Distance and environment",
+  "Screening",
+  "For a conservative subset use MP_valid = 1, MP_polar = 0, MP_env_match = 1 and MP_method_km ≤ 500. This retains 1,586 cells. It does not guarantee accuracy."
+ ],
+ [
+  "Grid extraction",
+  "Static and mixed reference periods",
+  "1° cells",
+  "Use the supplied Station_extraction sources. Sample native pixels before searching within 25 km for eligible neighbouring values. River distance uses the supplied line vertices."
+ ],
+ [
+  "Model",
+  "Sediment_MP.pyz",
+  "1,037 events",
+  "The original robust spatial kernel model predicts ln(1 + event mean abundance). Record dates, core layers, source conventions and detection limits vary. This map has no single reference year."
+ ],
+ [
+  "Bootstrap",
+  "Resample 904 site blocks",
+  "200 refits",
+  "Draw 904 development blocks with replacement in each replicate, using seed 927. Refit the robust coefficients with the deployed feature scaling and kernel weights held fixed."
+ ],
+ [
+  "Sources",
+  "Grid and observation data",
+  "Provenance",
+  "GOcean_CH4_Flux.xlsx supplies the first ten fields. GOcean_CH4_R4 supplies the ocean mask. Marine_Sediment_Microplastics.xlsx supplies the station observations behind Sediment_MP. Methane fluxes are unused."
+ ]
+]

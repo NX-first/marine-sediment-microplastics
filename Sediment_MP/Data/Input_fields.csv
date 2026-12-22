@@ -1,0 +1,31 @@
+﻿field,description,unit,station_template,full_template,missing_policy
+group_id,"Unique event label, retained only for matching",Text,True,True,Generated if column omitted
+date,"Date for short station input only. Use YYYY-MM-DD, YYYY-MM, YYYY or leave blank.",Date,True,False,Can be blank
+lat,Latitude,degrees north,True,True,Required
+lon,Longitude,degrees east,True,True,Required
+depth,Reported water depth or ETOPO depth when the reported value is missing,m,True,True,Required
+year,Sampling year if available,Year,False,True,Can be blank
+lo,Lower particle size limit if known,Micrometres,True,True,Can be blank
+hi,Upper particle size limit if known,Micrometres,True,True,Can be blank
+method,"Sampling or analysis method, as listed in Context_values.csv",Category,True,True,Required
+sea,Sea or region,Category,True,True,Required
+habitat,Local habitat description,Category,True,True,Required
+environment,Seabed or Seabed core,Category,True,True,Required
+TOC,Sediment total organic carbon,Unspecified,False,True,Median imputation plus missingness flag
+Salinity,Salinity,Unspecified,False,True,Median imputation plus missingness flag
+Bottom DO,Bottom-water dissolved oxygen,Unspecified,False,True,Median imputation plus missingness flag
+Bottom temperature,Bottom-water temperature,Unspecified,False,True,Median imputation plus missingness flag
+Bottom Drag,Bottom drag,Unspecified,False,True,Median imputation plus missingness flag
+Bottom water velocity,Bottom-water speed,Unspecified,False,True,Median imputation plus missingness flag
+x_seafloor_organic_carbon,Mean organic carbon flux to the seafloor,Unspecified,False,True,Median imputation plus missingness flag
+x_sediment_grain_size,Mean sediment grain size,Unspecified,False,True,Median imputation plus missingness flag
+x_sediment_porosity,Sediment porosity,Unspecified,False,True,Median imputation plus missingness flag
+x_slope,Seafloor slope,Unspecified,False,True,Median imputation plus missingness flag
+x_coastdist,Signed distance to the coastline,Unspecified,False,True,Median imputation plus missingness flag
+x_bottom_no3,Mean bottom-water nitrate (source period labeled 2010s),Unspecified,False,True,Median imputation plus missingness flag
+x_npp,Net primary production,Unspecified,False,True,Median imputation plus missingness flag
+x_tide_m2,M2 tidal elevation amplitude,Unspecified,False,True,Median imputation plus missingness flag
+wind,Wind speed at 10 m,Unspecified,False,True,Median imputation plus missingness flag
+wave_height,Significant wave height,Unspecified,False,True,Median imputation plus missingness flag
+x_chla,Chlorophyll a concentration,Unspecified,False,True,Median imputation plus missingness flag
+major_watercourse_km,Great-circle distance to the nearest vertex of the major river network,km,False,True,Median imputation plus missingness flag

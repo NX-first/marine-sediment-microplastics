@@ -1,0 +1,21 @@
+{
+  "method": 0.88143,
+  "region": 0.61565,
+  "habitat": 1.43583,
+  "environment": 0.15243,
+  "family": 0.48061,
+  "size": 0.07574,
+  "geo": 0.17144,
+  "depth": 0.08062,
+  "grids": 0.18041,
+  "method_region": 1.46523,
+  "method_habitat": 0.28308,
+  "method_region_habitat": 0.5203,
+  "local": 0.58272,
+  "broad": 0.23186,
+  "local_depth": 0.1623,
+  "method_grids": 0.17614,
+  "time": 0.15745,
+  "regional_grids": 0.14176,
+  "local_grids": 0.20885
+}

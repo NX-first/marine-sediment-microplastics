@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying study. Record the release tag or commit used."
+type: software
+title: "Marine Sediment Microplastics"
+authors:
+  - name: "Marine Sediment Microplastics contributors"
+license: MIT
+keywords:
+  - marine sediments
+  - microplastics
+  - kernel ridge regression
+  - spatial validation
+  - global mapping
